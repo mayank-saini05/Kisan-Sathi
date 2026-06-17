@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-farm",
+      "description": "Lush green wheat field during sunrise",
+      "imageUrl": "https://picsum.photos/seed/agriculture1/1200/600",
+      "imageHint": "green farm"
+    },
+    {
+      "id": "crop-wheat",
+      "description": "Golden wheat stalks",
+      "imageUrl": "https://picsum.photos/seed/wheat/400/300",
+      "imageHint": "wheat crop"
+    },
+    {
+      "id": "crop-rice",
+      "description": "Paddy fields in water",
+      "imageUrl": "https://picsum.photos/seed/rice/400/300",
+      "imageHint": "rice paddy"
+    },
+    {
+      "id": "crop-sugarcane",
+      "description": "Sugarcane plantation",
+      "imageUrl": "https://picsum.photos/seed/sugarcane/400/300",
+      "imageHint": "sugarcane farm"
+    },
+    {
+      "id": "crop-mustard",
+      "description": "Yellow mustard flowers",
+      "imageUrl": "https://picsum.photos/seed/mustard/400/300",
+      "imageHint": "mustard field"
+    },
+    {
+      "id": "crop-potato",
+      "description": "Potato plants in soil",
+      "imageUrl": "https://picsum.photos/seed/potato/400/300",
+      "imageHint": "potato harvest"
+    }
+  ]
+}
